@@ -98,7 +98,6 @@ export class OnceHubTrigger implements INodeType {
 				placeholder: 'My n8n Webhook',
 			},
 		],
-		usableAsTool: true,
 	};
 
 	webhookMethods = {
