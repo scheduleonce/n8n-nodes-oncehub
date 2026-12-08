@@ -1,0 +1,14 @@
+saveExact: true
+autoInstallPeers: true
+strictPeerDependencies: false
+enablePrePostScripts: true
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+strictDepBuilds: true
+verifyStoreIntegrity: true
+allowBuilds:
+  'cpu-features': true
+  'eslint-plugin-n8n-nodes-base': false
+  'isolated-vm': true
+  'ssh2': true
