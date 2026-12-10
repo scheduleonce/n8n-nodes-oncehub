@@ -3,7 +3,7 @@
 	"version": "1.0.5",
 	"description": "OnceHub n8n community node package for integration",
 	"license": "MIT",
-	"homepage": "",
+	"homepage": "https://github.com/scheduleonce/n8n-nodes-oncehub#readme",
 	"keywords": [
 		"n8n-community-node-package"
 	],
@@ -49,5 +49,14 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
-	}
+	},
+	"packageManager": "pnpm@12.17.0",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.17.0",
+			"onFail": "download"
+		}
+	},
+	"dependencies": {}
 }
